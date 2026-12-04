@@ -1,6 +1,6 @@
 # Dubai Airport Freezone GITEX 2026 webform
 
-The bilingual lead form uses the supplied DAFZ logo, circular artwork, and inquiry topics. The background rotates when the visitor allows motion.
+The bilingual lead form uses the supplied DAFZ logo, circular wireframe, and inquiry topics. The wireframe rotates when the visitor allows motion.
 
 Run `python -m http.server 8000` from this folder and open `http://localhost:8000/` to preview the form. Open `/thanks/` to preview the confirmation page.
 

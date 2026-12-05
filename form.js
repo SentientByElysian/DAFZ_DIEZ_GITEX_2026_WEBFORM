@@ -10,7 +10,7 @@ const copy = {
     labels: ["Full name", "Mobile number", "Email address", "Company name (optional)"],
     placeholders: ["Your full name", "+971 50 123 4567", "alex@example.com", "Company name (optional)"],
     inquiry: "Your Inquiry", comment: "Comment", commentHint: "Comment (optional)",
-    options: ["Choose an inquiry", "Community", "Advantage", "Setup", "Support"],
+    options: ["Choose an inquiry", "Join the DAFZ community", "Explore the DAFZ advantage", "Set up my business", "Business support services"],
     next: "Continue", back: "Back", submit: "Submit", progress: "Form progress", language: "Language",
     errors: ["Enter your name.", "Enter a UAE mobile number such as 050 123 4567, or include your country code.", "Enter an email address like alex@example.com.", "", "Choose an inquiry."],
     thanks: "Thanks, {name}!", received: "We’ve received your inquiry."
@@ -25,8 +25,8 @@ const copy = {
     ],
     labels: ["الاسم الكامل", "رقم الهاتف المتحرك", "البريد الإلكتروني", "اسم الشركة (اختياري)"],
     placeholders: ["اسمك الكامل", "+971 50 123 4567", "alex@example.com", "اسم الشركة (اختياري)"],
-    inquiry: "استفسارك", comment: "تعليق", commentHint: "تعليق (اختياري)",
-    options: ["اختر نوع الاستفسار", "مجتمع", "ميزة", "يثبّت", "يدعم"],
+    inquiry: "استفسارك", comment: "ملاحظات", commentHint: "ملاحظات (اختياري)",
+    options: ["اختر نوع الاستفسار", "الانضمام إلى مجتمع المنطقة الحرة لمطار دبي", "اكتشاف مزايا المنطقة الحرة لمطار دبي", "تأسيس عملي التجاري", "خدمات دعم الأعمال"],
     next: "متابعة", back: "رجوع", submit: "إرسال", progress: "تقدّم النموذج", language: "اللغة",
     errors: ["أدخل اسمك.", "أدخل رقم هاتف متحرك إماراتيًا مثل 050 123 4567، أو أضف رمز بلدك.", "أدخل عنوان بريد إلكتروني مثل alex@example.com.", "", "اختر نوع الاستفسار."],
     thanks: "شكرًا يا {name}!", received: "لقد استلمنا استفسارك."
@@ -186,7 +186,7 @@ function setupForm(form) {
     progress.setAttribute("aria-label", text.progress);
     progress.setAttribute("aria-valuenow", String(step + 1));
     progress.style.setProperty("--progress", `${(step + 1) * 20}%`);
-    document.title = language === "ar" ? "سجّل اهتمامك | المنطقة الحرة بمطار دبي" : "Register your interest | Dubai Airport Freezone";
+    document.title = language === "ar" ? "سجّل اهتمامك | المنطقة الحرة لمطار دبي" : "Register your interest | Dubai Airport Freezone";
     if (invalidField) error.textContent = text.errors[step];
   }
 
@@ -365,7 +365,7 @@ function setupConfirmation(heading) {
     language = selected;
     const text = copy[language];
     const genericThanks = language === "ar" ? "شكرًا لك" : "Thank you";
-    document.title = language === "ar" ? "شكرًا لك | المنطقة الحرة بمطار دبي" : "Thank you | Dubai Airport Freezone";
+    document.title = language === "ar" ? "شكرًا لك | المنطقة الحرة لمطار دبي" : "Thank you | Dubai Airport Freezone";
     heading.textContent = confirmation?.firstName ? personalize(text.thanks, confirmation.firstName) : genericThanks;
     document.querySelector(".confirmation").textContent = text.received;
     // An explicit English selection must survive a reload from an Arabic submission.

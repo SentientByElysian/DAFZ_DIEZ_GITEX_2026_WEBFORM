@@ -16,7 +16,7 @@ body, h1, p {
 body {
   position: relative;
   isolation: isolate;
-  background: linear-gradient(145deg, #0a3442, #06171f 72%);
+  background: linear-gradient(145deg, #10404e, #06171f);
 }
 
 .layout::before {
